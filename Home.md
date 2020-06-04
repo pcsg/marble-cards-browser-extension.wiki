@@ -10,6 +10,9 @@ This here is a browser plugin for the cryptocurrency crypto-collectibles Marble.
 
 ## FAQ
 
+*   What are Marble cards, anyway
+*   How can I help?
+
 ### **What are Marble cards, anyway?**
 
 *   It’s a way to create and trade unique digital cards based on URLs
@@ -18,3 +21,17 @@ This here is a browser plugin for the cryptocurrency crypto-collectibles Marble.
 *   All Marble cards are non-fungible tokens built on Ethereum
 
 [More about Marble.Cards](https://marble.cards/)
+
+### How can I help?
+
+**You can program?**
+
+Very cool. Help is welcome, you are welcome to send PR's, but please have a close look at the source code and stick to the code standard.
+
+**You can not program?**
+
+Also good and not bad. Even as a non-programmer your help is welcome. You have ideas for additions or improvements? You found a bug? Please write these things under https://github.com/pcsg/marble-cards-browser-extension/issues. Please do not send these things via Twitter, Chat, Mail or any other way. The Issues is exactly the right place for that.
+
+**You don't know how else you can help?**
+
+You really want to help? No problem, just have a look at the Marble.Cards Chat. If you can't help us with the plugin, the guys at Marble.Cards probably need help too. You can find the Discord Chat at: https://discord.gg/RUC2KdZ
