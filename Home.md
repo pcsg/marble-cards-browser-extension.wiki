@@ -10,10 +10,13 @@ This here is a browser plugin for the cryptocurrency crypto-collectibles Marble.
 
 ## FAQ
 
-*   What are Marble cards, anyway
+*   What are Marble cards?
+*   What I need to marble? (wallet, eth)
+*   What is meta mask?
+*   What is a collectible?
 *   How can I help?
 
-### **What are Marble cards, anyway?**
+### What are Marble cards?
 
 *   It’s a way to create and trade unique digital cards based on URLs
 *   Every web page can only be marbled once and by one person only
@@ -21,6 +24,24 @@ This here is a browser plugin for the cryptocurrency crypto-collectibles Marble.
 *   All Marble cards are non-fungible tokens built on Ethereum
 
 [More about Marble.Cards](https://marble.cards/)
+
+### What I need to marble?
+
+- ETH Wallet, you will get it with https://metamask.io
+
+### What is meta mask?
+
+MetaMask is crypto wallet & gateway to blockchain apps. 
+You can see MetaMask as your wallet in the browser.
+
+### What is a collectible?
+
+A crypto-collectible is a one-of-a-kind non-fungible digital asset.
+
+What?!? **I know, ok, a little bit simpler:**
+
+Collectibles are unique digital goods that can be exchanged. Think of collectibles as a kind of object only in digital form. These objects can represent cards, things, images and much more. 
+Collectibles come in many varieties, the most famous are CryptoKitties or Cards like from Gods Unchained.
 
 ### How can I help?
 
