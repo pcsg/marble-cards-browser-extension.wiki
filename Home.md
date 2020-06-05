@@ -31,7 +31,7 @@ This here is a browser plugin for the cryptocurrency crypto-collectibles Marble.
 
 ### What is meta mask?
 
-MetaMask is crypto wallet & gateway to blockchain apps. 
+MetaMask is a cryptocurrency wallet & gateway to blockchain apps. 
 You can see MetaMask as your wallet in the browser.
 
 ### What is a collectible?
