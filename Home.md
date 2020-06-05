@@ -27,7 +27,7 @@ This here is a browser plugin for the cryptocurrency crypto-collectibles Marble.
 
 ### What I need to marble?
 
-- ETH Wallet, you will get it with https://metamask.io
+- You need an ETH Wallet. You will get it with https://metamask.io
 
 ### What is meta mask?
 
