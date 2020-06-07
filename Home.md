@@ -10,6 +10,7 @@ This here is a browser plugin for the cryptocurrency crypto-collectibles Marble.
 
 ## FAQ
 
+*   [Installation]
 *   [What are Marble cards?](#what-are-marble-cards)
 *   [What I need to marble? (wallet, eth)](#what-i-need-to-marble)
 *   [What is meta mask?](#what-is-meta-mask)
@@ -18,6 +19,11 @@ This here is a browser plugin for the cryptocurrency crypto-collectibles Marble.
 *   [How to marble, how can I create a card?](#how-to-marble-how-can-i-create-a-card)
 *   [How can I help?](#how-can-i-help)
 *   [Further Link](#further-links)
+
+### Installation
+
+- [Chrome Store](https://chrome.google.com/webstore/detail/marblecards/kokmlkbifjngmeblghcfedpbheodijoh)
+- [Firefox Add-ons](https://addons.mozilla.org/de/firefox/addon/marble-cards/)
 
 ### What are Marble cards?
 
@@ -50,7 +56,7 @@ Collectibles come in many varieties, the most famous are CryptoKitties or Cards 
 
 You are now equipped with Meta Mask and want to have your first card? Great!
 
-On your way to Marble Master you have several possibilities to get hold of cards. You can buy / auction cards, create cards yourself or win cards.
+On your way to a Marble Master you have several possibilities to get cards. You can buy / auction cards, create cards yourself or win cards.
 
 **Buy / auction cards**
 
@@ -71,10 +77,10 @@ At the moment all this action is being held in the [Discord](https://discord.gg/
 
 ### How to marble, how can I create a card?
 
-You have found an URL which you can create as a card and which is available? Well, then let's go.
+You have found an URL which is available to marble as a card? Well, then let's go.
 For this go to the following link: https://marble.cards/create
 
-Then insert your link into the input field and click on the button "Check availablity
+Then insert your URL into the input field and click on the button "Check availablity
 
 ![How to create](https://i.ibb.co/1THN8gt/marble-create.png)
 
