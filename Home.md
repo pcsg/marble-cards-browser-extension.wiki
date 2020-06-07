@@ -10,7 +10,7 @@ This here is a browser plugin for the cryptocurrency crypto-collectibles Marble.
 
 ## FAQ
 
-*   [Installation]
+*   [Installation](#installation)
 *   [What are Marble cards?](#what-are-marble-cards)
 *   [What I need to marble? (wallet, eth)](#what-i-need-to-marble)
 *   [What is meta mask?](#what-is-meta-mask)
