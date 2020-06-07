@@ -17,7 +17,12 @@ This here is a browser plugin for the cryptocurrency crypto-collectibles Marble.
 *   [What is a collectible?](#what-is-a-collectible)
 *   [How I get my first card?](#how-i-get-my-first-card)
 *   [How to marble, how can I create a card?](#how-to-marble-how-can-i-create-a-card)
-*   [Why can't I marble Wikipedia URLs?]()
+*   [Why can't I marble Wikipedia URLs?](#why-cant-i-marble-wikipedia-urls)
+*   [What types of cards are there?](#what-types-of-cards-are-there)
+*   [What are Genesis Cards?](#what-are-genesis-cards)
+*   [What are Origin Cards?](#what-are-origin-cards)
+*   [What are Edition Cards?](#what-are-edition-cards)
+*   [What are Gold Cards?](#what-are-gold-cards)
 *   [How can I help?](#how-can-i-help)
 *   [Further Link](#further-links)
 
@@ -100,6 +105,10 @@ Genesis Cards are the first cards created in Marble.Cards. There are 33 Genesis 
 ### What are Origin Cards?
 
 Origin Cards are the first cards created in Marble.Cards, too. But unlike the Genesis Cards, these cards were created after the Genesis Cards. In total there are 966 Origin Cards.
+
+### What are Edition Cards
+
+Edition cards are special cards which have a special background. This background is not determined by the algorithm but was created by an artist. *More coming soon....*
 
 ### What are Gold Cards?
 
