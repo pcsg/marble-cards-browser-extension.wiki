@@ -17,6 +17,7 @@ This here is a browser plugin for the cryptocurrency crypto-collectibles Marble.
 *   [How I get my first card?](#how-i-get-my-first-card)
 *   [How to marble, how can I create a card?](#how-to-marble-how-can-i-create-a-card)
 *   [How can I help?](#how-can-i-help)
+*   [Further Link](#further-links)
 
 ### What are Marble cards?
 
@@ -90,3 +91,10 @@ Also good and not bad. Even as a non-programmer your help is welcome. You have i
 **You don't know how else you can help?**
 
 You really want to help? No problem, just have a look at the Marble.Cards Chat. If you can't help us with the plugin, the guys at Marble.Cards probably need help too. You can find the Discord Chat at: https://discord.gg/RUC2KdZ
+
+### Further Links
+
+- [Official Marble.Cards FAQ](https://marble.cards/faq)
+- [Official Marble.Cards Discord](https://discord.gg/RUC2KdZ)
+- [Official Marble.Cards Twitter](https://twitter.com/Marble_cards)
+- [Official Marble.Cards Telegram](https://t.me/marblecards)
