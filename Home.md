@@ -14,6 +14,8 @@ This here is a browser plugin for the cryptocurrency crypto-collectibles Marble.
 *   What I need to marble? (wallet, eth)
 *   What is meta mask?
 *   What is a collectible?
+*   How I get my first card?
+*   How to marble, how can I create a card?
 *   How can I help?
 
 ### What are Marble cards?
@@ -42,6 +44,37 @@ What?!? **I know, ok, a little bit simpler:**
 
 Collectibles are unique digital goods that can be exchanged. Think of collectibles as a kind of object only in digital form. These objects can represent cards, things, images and much more. 
 Collectibles come in many varieties, the most famous are CryptoKitties or Cards like from Gods Unchained.
+
+###  How I get my first card
+
+You are now equipped with Meta Mask and want to have your first card? Great!
+
+On your way to Marble Master you have several possibilities to get hold of cards. You can buy / auction cards, create cards yourself or win cards.
+
+**Buy / auction cards**
+Let's start with the easier way. Buying cards by auction. On [OpenSea](https://opensea.io/assets/marblecards?ref=0x471f2b55035a9cfdec727fd1f1838af600234b16) you will find a wealth of cards. I think everyone can find something here.
+
+**Create cards**
+
+Yes you can create your own cards! That's what's so cool about MarbleCards. You have to be aware of a few things. Not every url is available at the moment.
+
+With the Marble Plugin you can quickly check which URL is still available. So first find a URL which is still available and for which you are able to create a card for it.
+
+All further steps are explained under *How to marble, how can I create a card?*
+
+**Win cards**
+
+Marble Cards has many competitions, lotteries and giveaways.  
+At the moment all this action is being held in the [Discord](https://discord.gg/RUC2KdZ). Just take a look at the Discord. Here you will find not only giveaways but also like-minded people :-) 
+
+### How to marble, how can I create a card?
+
+You have found an URL which you can create as a card and which is available? Well, then let's go.
+For this go to the following link: https://marble.cards/create
+
+Then insert your link into the input field and click on the button "Check availablity
+
+![](https://i.ibb.co/1THN8gt/marble-create.png)
 
 ### How can I help?
 
