@@ -10,13 +10,13 @@ This here is a browser plugin for the cryptocurrency crypto-collectibles Marble.
 
 ## FAQ
 
-*   What are Marble cards?
-*   What I need to marble? (wallet, eth)
-*   What is meta mask?
-*   What is a collectible?
-*   How I get my first card?
-*   How to marble, how can I create a card?
-*   How can I help?
+*   [What are Marble cards?](#what-are-marble-cards)
+*   [What I need to marble? (wallet, eth)](#what-i-need-to-marble)
+*   [What is meta mask?](#what-is-meta-mask)
+*   [What is a collectible?](#what-is-a-collectible)
+*   [How I get my first card?](#how-i-get-my-first-card)
+*   [How to marble, how can I create a card?](#how-to-marble-how-can-i-create-a-card)
+*   [How can I help?](#how-can-i-help)
 
 ### What are Marble cards?
 
@@ -52,6 +52,7 @@ You are now equipped with Meta Mask and want to have your first card? Great!
 On your way to Marble Master you have several possibilities to get hold of cards. You can buy / auction cards, create cards yourself or win cards.
 
 **Buy / auction cards**
+
 Let's start with the easier way. Buying cards by auction. On [OpenSea](https://opensea.io/assets/marblecards?ref=0x471f2b55035a9cfdec727fd1f1838af600234b16) you will find a wealth of cards. I think everyone can find something here.
 
 **Create cards**
@@ -74,7 +75,7 @@ For this go to the following link: https://marble.cards/create
 
 Then insert your link into the input field and click on the button "Check availablity
 
-![](https://i.ibb.co/1THN8gt/marble-create.png)
+![How to create](https://i.ibb.co/1THN8gt/marble-create.png)
 
 ### How can I help?
 
