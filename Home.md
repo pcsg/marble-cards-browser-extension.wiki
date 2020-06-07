@@ -12,10 +12,10 @@ This here is a browser plugin for the cryptocurrency crypto-collectibles Marble.
 
 *   [Installation](#installation)
 *   [What are Marble cards?](#what-are-marble-cards)
-*   [What I need to marble? (wallet, eth)](#what-i-need-to-marble)
+*   [What need I to marble? (wallet, eth)](#what-i-need-to-marble)
 *   [What is meta mask?](#what-is-meta-mask)
 *   [What is a collectible?](#what-is-a-collectible)
-*   [How I get my first card?](#how-i-get-my-first-card)
+*   [How get I my first card?](#how-i-get-my-first-card)
 *   [How to marble, how can I create a card?](#how-to-marble-how-can-i-create-a-card)
 *   [Why can't I marble Wikipedia URLs?](#why-cant-i-marble-wikipedia-urls)
 *   [What types of cards are there?](#what-types-of-cards-are-there)
@@ -40,7 +40,7 @@ This here is a browser plugin for the cryptocurrency crypto-collectibles Marble.
 
 [More about Marble.Cards](https://marble.cards/)
 
-### What I need to marble?
+### What need I to marble?
 
 - You need an ETH Wallet. You will get it with https://metamask.io
 
@@ -58,7 +58,7 @@ What?!? **I know, ok, a little bit simpler:**
 Collectibles are unique digital goods that can be exchanged. Think of collectibles as a kind of object only in digital form. These objects can represent cards, things, images and much more. 
 Collectibles come in many varieties, the most famous are CryptoKitties or Cards like from Gods Unchained.
 
-###  How I get my first card
+###  How get I my first card
 
 You are now equipped with Meta Mask and want to have your first card? Great!
 
