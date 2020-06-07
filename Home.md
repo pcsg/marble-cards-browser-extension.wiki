@@ -17,6 +17,7 @@ This here is a browser plugin for the cryptocurrency crypto-collectibles Marble.
 *   [What is a collectible?](#what-is-a-collectible)
 *   [How I get my first card?](#how-i-get-my-first-card)
 *   [How to marble, how can I create a card?](#how-to-marble-how-can-i-create-a-card)
+*   [Why can't I marble Wikipedia URLs?]()
 *   [How can I help?](#how-can-i-help)
 *   [Further Link](#further-links)
 
@@ -83,6 +84,26 @@ For this go to the following link: https://marble.cards/create
 Then insert your URL into the input field and click on the button "Check availablity
 
 ![How to create](https://i.ibb.co/1THN8gt/marble-create.png)
+
+### Why can't I marble Wikipedia URLs?
+
+There are Wikipedia cards. But these belong to the Genesis cards. At the moment it is not possible to create Wikipedia cards yourself.
+
+### What types of cards are there?
+
+At the moment there are different types of cards. Genesis, Origin, Edition and regular cards. In addition to the types of cards, there are also properties that can make a card more valuable. Each card has a level and can also become gold.
+
+### What are Genesis Cards?
+
+Genesis Cards are the first cards created in Marble.Cards. There are 33 Genesis Cards in total and there will never be more.
+
+### What are Origin Cards?
+
+Origin Cards are the first cards created in Marble.Cards, too. But unlike the Genesis Cards, these cards were created after the Genesis Cards. In total there are 966 Origin Cards.
+
+### What are Gold Cards?
+
+When creating / marbling a card, the card can get the gold status. Only 5% of the cards receive the gold status and it is determined randomly during the creation of the cards.
 
 ### How can I help?
 
